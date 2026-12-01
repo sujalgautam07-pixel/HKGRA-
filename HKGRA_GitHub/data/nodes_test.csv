@@ -1,0 +1,14 @@
+id,name,description
+TST_1,KOH Prep Test,Manually Curated Diagnostic Test
+TST_2,Skin Prick Test,Manually Curated Diagnostic Test
+TST_3,Upper Endoscopy,Manually Curated Diagnostic Test
+TST_4,HIV ELISA,Manually Curated Diagnostic Test
+TST_5,CD4 Count,Manually Curated Diagnostic Test
+TST_6,HbA1c,Manually Curated Diagnostic Test
+TST_7,Blood Glucose Fasting,Manually Curated Diagnostic Test
+TST_8,Blood Pressure Monitoring,Manually Curated Diagnostic Test
+TST_9,MRI Brain,Manually Curated Diagnostic Test
+TST_10,Peripheral Blood Smear,Manually Curated Diagnostic Test
+TST_11,Chest X-Ray,Manually Curated Diagnostic Test
+TST_12,AFB Smear,Manually Curated Diagnostic Test
+TST_13,Sputum Culture,Manually Curated Diagnostic Test

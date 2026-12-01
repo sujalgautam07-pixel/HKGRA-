@@ -1,0 +1,1090 @@
+id,name,description
+SYM_1,itching,Severity: 1
+SYM_2,skin rash,Severity: 3
+SYM_3,nodal skin eruptions,Severity: 4
+SYM_4,dischromic  patches,Symptom from Kaggle dataset
+SYM_5,continuous sneezing,Severity: 4
+SYM_6,shivering,Severity: 5
+SYM_7,chills,Severity: 3
+SYM_8,watering from eyes,Severity: 4
+SYM_9,stomach pain,Severity: 5
+SYM_10,acidity,Severity: 3
+SYM_11,ulcers on tongue,Severity: 4
+SYM_12,vomiting,Severity: 5
+SYM_13,cough,Severity: 4
+SYM_14,chest pain,Severity: 7
+SYM_15,yellowish skin,Severity: 3
+SYM_16,nausea,Severity: 5
+SYM_17,loss of appetite,Severity: 4
+SYM_18,abdominal pain,Severity: 4
+SYM_19,yellowing of eyes,Severity: 4
+SYM_20,burning micturition,Severity: 6
+SYM_21,spotting  urination,Symptom from Kaggle dataset
+SYM_22,passage of gases,Severity: 5
+SYM_23,internal itching,Severity: 4
+SYM_24,indigestion,Severity: 5
+SYM_25,muscle wasting,Severity: 3
+SYM_26,patches in throat,Severity: 6
+SYM_27,high fever,Severity: 7
+SYM_28,extra marital contacts,Severity: 5
+SYM_29,fatigue,Severity: 4
+SYM_30,weight loss,Severity: 3
+SYM_31,restlessness,Severity: 5
+SYM_32,lethargy,Severity: 2
+SYM_33,irregular sugar level,Severity: 5
+SYM_34,blurred and distorted vision,Severity: 5
+SYM_35,obesity,Severity: 4
+SYM_36,excessive hunger,Severity: 4
+SYM_37,increased appetite,Severity: 5
+SYM_38,polyuria,Severity: 4
+SYM_39,sunken eyes,Severity: 3
+SYM_40,dehydration,Severity: 4
+SYM_41,diarrhoea,Severity: 6
+SYM_42,breathlessness,Severity: 4
+SYM_43,family history,Severity: 5
+SYM_44,mucoid sputum,Severity: 4
+SYM_45,headache,Severity: 3
+SYM_46,dizziness,Severity: 4
+SYM_47,loss of balance,Severity: 4
+SYM_48,lack of concentration,Severity: 3
+SYM_49,stiff neck,Severity: 4
+SYM_50,depression,Severity: 3
+SYM_51,irritability,Severity: 2
+SYM_52,visual disturbances,Severity: 3
+SYM_53,back pain,Severity: 3
+SYM_54,weakness in limbs,Severity: 7
+SYM_55,neck pain,Severity: 5
+SYM_56,weakness of one body side,Severity: 4
+SYM_57,altered sensorium,Severity: 2
+SYM_58,dark urine,Severity: 4
+SYM_59,sweating,Severity: 3
+SYM_60,muscle pain,Severity: 2
+SYM_61,mild fever,Severity: 5
+SYM_62,swelled lymph nodes,Severity: 6
+SYM_63,malaise,Severity: 6
+SYM_64,red spots over body,Severity: 3
+SYM_65,joint pain,Severity: 3
+SYM_66,pain behind the eyes,Severity: 4
+SYM_67,constipation,Severity: 4
+SYM_68,toxic look (typhos),Severity: 5
+SYM_69,belly pain,Severity: 4
+SYM_70,yellow urine,Severity: 4
+SYM_71,receiving blood transfusion,Severity: 5
+SYM_72,receiving unsterile injections,Severity: 2
+SYM_73,coma,Severity: 7
+SYM_74,stomach bleeding,Severity: 6
+SYM_75,acute liver failure,Severity: 6
+SYM_76,swelling of stomach,Severity: 7
+SYM_77,distention of abdomen,Severity: 4
+SYM_78,history of alcohol consumption,Severity: 5
+SYM_79,fluid overload,Severity: 4
+SYM_80,phlegm,Severity: 5
+SYM_81,blood in sputum,Severity: 5
+SYM_82,throat irritation,Severity: 4
+SYM_83,redness of eyes,Severity: 5
+SYM_84,sinus pressure,Severity: 4
+SYM_85,runny nose,Severity: 5
+SYM_86,congestion,Severity: 5
+SYM_87,loss of smell,Severity: 3
+SYM_88,fast heart rate,Severity: 5
+SYM_89,rusty sputum,Severity: 4
+SYM_90,pain during bowel movements,Severity: 5
+SYM_91,pain in anal region,Severity: 6
+SYM_92,bloody stool,Severity: 5
+SYM_93,irritation in anus,Severity: 6
+SYM_94,cramps,Severity: 4
+SYM_95,bruising,Severity: 4
+SYM_96,swollen legs,Severity: 5
+SYM_97,swollen blood vessels,Severity: 5
+SYM_98,prominent veins on calf,Severity: 6
+SYM_99,weight gain,Severity: 3
+SYM_100,cold hands and feets,Severity: 5
+SYM_101,mood swings,Severity: 3
+SYM_102,puffy face and eyes,Severity: 5
+SYM_103,enlarged thyroid,Severity: 6
+SYM_104,brittle nails,Severity: 5
+SYM_105,swollen extremeties,Severity: 5
+SYM_106,abnormal menstruation,Severity: 6
+SYM_107,muscle weakness,Severity: 2
+SYM_108,anxiety,Severity: 4
+SYM_109,slurred speech,Severity: 4
+SYM_110,palpitations,Severity: 4
+SYM_111,drying and tingling lips,Severity: 4
+SYM_112,knee pain,Severity: 3
+SYM_113,hip joint pain,Severity: 2
+SYM_114,swelling joints,Severity: 5
+SYM_115,painful walking,Severity: 2
+SYM_116,movement stiffness,Severity: 5
+SYM_117,spinning movements,Severity: 6
+SYM_118,unsteadiness,Severity: 4
+SYM_119,pus filled pimples,Severity: 2
+SYM_120,blackheads,Severity: 2
+SYM_121,scurring,Severity: 2
+SYM_122,bladder discomfort,Severity: 4
+SYM_123,foul smell of urine,Symptom from Kaggle dataset
+SYM_124,continuous feel of urine,Severity: 6
+SYM_125,skin peeling,Severity: 3
+SYM_126,silver like dusting,Severity: 2
+SYM_127,small dents in nails,Severity: 2
+SYM_128,inflammatory nails,Severity: 2
+SYM_129,blister,Severity: 4
+SYM_130,red sore around nose,Severity: 2
+SYM_131,yellow crust ooze,Severity: 3
+SYM_132,gastrointestinal pain,Symptom (Side Effect) from SIDER
+SYM_133,amblyopia,Symptom (Side Effect) from SIDER
+SYM_134,anaemia,Symptom (Side Effect) from SIDER
+SYM_135,decreased appetite,Symptom (Side Effect) from SIDER
+SYM_136,arrhythmia,Symptom (Side Effect) from SIDER
+SYM_137,asthenia,Symptom (Side Effect) from SIDER
+SYM_138,atrial fibrillation,Symptom (Side Effect) from SIDER
+SYM_139,bronchitis,Symptom (Side Effect) from SIDER
+SYM_140,cardiovascular disorder,Symptom (Side Effect) from SIDER
+SYM_141,infection,Symptom (Side Effect) from SIDER
+SYM_142,anaphylactic shock,Symptom (Side Effect) from SIDER
+SYM_143,angioedema,Symptom (Side Effect) from SIDER
+SYM_144,pain,Symptom (Side Effect) from SIDER
+SYM_145,urticaria,Symptom (Side Effect) from SIDER
+SYM_146,injection site pain,Symptom (Side Effect) from SIDER
+SYM_147,aphasia,Symptom (Side Effect) from SIDER
+SYM_148,mental disorder,Symptom (Side Effect) from SIDER
+SYM_149,brain neoplasm,Symptom (Side Effect) from SIDER
+SYM_150,oedema,Symptom (Side Effect) from SIDER
+SYM_151,rash,Symptom (Side Effect) from SIDER
+SYM_152,dermatitis,Symptom (Side Effect) from SIDER
+SYM_153,excoriation,Symptom (Side Effect) from SIDER
+SYM_154,eye disorder,Symptom (Side Effect) from SIDER
+SYM_155,body temperature increased,Symptom (Side Effect) from SIDER
+SYM_156,gastrointestinal disorder,Symptom (Side Effect) from SIDER
+SYM_157,glioma,Symptom (Side Effect) from SIDER
+SYM_158,cardiac disorder,Symptom (Side Effect) from SIDER
+SYM_159,alopecia,Symptom (Side Effect) from SIDER
+SYM_160,extravasation,Symptom (Side Effect) from SIDER
+SYM_161,hypersensitivity,Symptom (Side Effect) from SIDER
+SYM_162,leukopenia,Symptom (Side Effect) from SIDER
+SYM_163,pruritus,Symptom (Side Effect) from SIDER
+SYM_164,sensitisation,Symptom (Side Effect) from SIDER
+SYM_165,premature separation of placenta,Symptom (Side Effect) from SIDER
+SYM_166,arthralgia,Symptom (Side Effect) from SIDER
+SYM_167,musculoskeletal discomfort,Symptom (Side Effect) from SIDER
+SYM_168,asthma,Symptom (Side Effect) from SIDER
+SYM_169,bronchospasm,Symptom (Side Effect) from SIDER
+SYM_170,disseminated intravascular coagulation,Symptom (Side Effect) from SIDER
+SYM_171,arthritis,Symptom (Side Effect) from SIDER
+SYM_172,ascites,Symptom (Side Effect) from SIDER
+SYM_173,cellulitis,Symptom (Side Effect) from SIDER
+SYM_174,amniotic cavity infection,Symptom (Side Effect) from SIDER
+SYM_175,anaphylactoid syndrome of pregnancy,Symptom (Side Effect) from SIDER
+SYM_176,foetal distress syndrome,Symptom (Side Effect) from SIDER
+SYM_177,premature rupture of membranes,Symptom (Side Effect) from SIDER
+SYM_178,foetal heart rate,Symptom (Side Effect) from SIDER
+SYM_179,hypotension,Symptom (Side Effect) from SIDER
+SYM_180,immune system disorder,Symptom (Side Effect) from SIDER
+SYM_181,pregnancy,Symptom (Side Effect) from SIDER
+SYM_182,acidosis,Symptom (Side Effect) from SIDER
+SYM_183,haematuria,Symptom (Side Effect) from SIDER
+SYM_184,hypernatraemia,Symptom (Side Effect) from SIDER
+SYM_185,corneal oedema,Symptom (Side Effect) from SIDER
+SYM_186,corneal opacity,Symptom (Side Effect) from SIDER
+SYM_187,dyspnoea,Symptom (Side Effect) from SIDER
+SYM_188,flushing,Symptom (Side Effect) from SIDER
+SYM_189,hyperhidrosis,Symptom (Side Effect) from SIDER
+SYM_190,bradycardia,Symptom (Side Effect) from SIDER
+SYM_191,corneal decompensation,Symptom (Side Effect) from SIDER
+SYM_192,apnoea,Symptom (Side Effect) from SIDER
+SYM_193,atrioventricular block,Symptom (Side Effect) from SIDER
+SYM_194,somnolence,Symptom (Side Effect) from SIDER
+SYM_195,abscess,Symptom (Side Effect) from SIDER
+SYM_196,nervous system disorder,Symptom (Side Effect) from SIDER
+SYM_197,confusional state,Symptom (Side Effect) from SIDER
+SYM_198,feeling abnormal,Symptom (Side Effect) from SIDER
+SYM_199,cardiac failure congestive,Symptom (Side Effect) from SIDER
+SYM_200,haemolysis,Symptom (Side Effect) from SIDER
+SYM_201,hypochromic anaemia,Symptom (Side Effect) from SIDER
+SYM_202,anuria,Symptom (Side Effect) from SIDER
+SYM_203,balanitis,Symptom (Side Effect) from SIDER
+SYM_204,joint dislocation,Symptom (Side Effect) from SIDER
+SYM_205,dyspepsia,Symptom (Side Effect) from SIDER
+SYM_206,ecchymosis,Symptom (Side Effect) from SIDER
+SYM_207,phlebitis,Symptom (Side Effect) from SIDER
+SYM_208,venous thrombosis,Symptom (Side Effect) from SIDER
+SYM_209,sickle cell anaemia,Symptom (Side Effect) from SIDER
+SYM_210,brain oedema,Symptom (Side Effect) from SIDER
+SYM_211,choking,Symptom (Side Effect) from SIDER
+SYM_212,nasal obstruction,Symptom (Side Effect) from SIDER
+SYM_213,necrosis,Symptom (Side Effect) from SIDER
+SYM_214,hypoaesthesia,Symptom (Side Effect) from SIDER
+SYM_215,paraesthesia,Symptom (Side Effect) from SIDER
+SYM_216,pyoderma,Symptom (Side Effect) from SIDER
+SYM_217,dermatitis infected,Symptom (Side Effect) from SIDER
+SYM_218,erythema,Symptom (Side Effect) from SIDER
+SYM_219,dandruff,Symptom (Side Effect) from SIDER
+SYM_220,seborrhoeic dermatitis,Symptom (Side Effect) from SIDER
+SYM_221,application site anaesthesia,Symptom (Side Effect) from SIDER
+SYM_222,eye irritation,Symptom (Side Effect) from SIDER
+SYM_223,skin exfoliation,Symptom (Side Effect) from SIDER
+SYM_224,glossitis,Symptom (Side Effect) from SIDER
+SYM_225,homocystinuria,Symptom (Side Effect) from SIDER
+SYM_226,personality disorder,Symptom (Side Effect) from SIDER
+SYM_227,sleep disorder,Symptom (Side Effect) from SIDER
+SYM_228,tooth disorder,Symptom (Side Effect) from SIDER
+SYM_229,urinary incontinence,Symptom (Side Effect) from SIDER
+SYM_230,calcinosis,Symptom (Side Effect) from SIDER
+SYM_231,delirium,Symptom (Side Effect) from SIDER
+SYM_232,cardiac arrest,Symptom (Side Effect) from SIDER
+SYM_233,hypercalcaemia,Symptom (Side Effect) from SIDER
+SYM_234,obstructive airways disorder,Symptom (Side Effect) from SIDER
+SYM_235,obliterative bronchiolitis,Symptom (Side Effect) from SIDER
+SYM_236,intestinal obstruction,Symptom (Side Effect) from SIDER
+SYM_237,gastrointestinal obstruction,Symptom (Side Effect) from SIDER
+SYM_238,abdominal distension,Symptom (Side Effect) from SIDER
+SYM_239,agranulocytosis,Symptom (Side Effect) from SIDER
+SYM_240,aplastic anaemia,Symptom (Side Effect) from SIDER
+SYM_241,cyanosis,Symptom (Side Effect) from SIDER
+SYM_242,enterocolitis,Symptom (Side Effect) from SIDER
+SYM_243,gastrooesophageal reflux disease,Symptom (Side Effect) from SIDER
+SYM_244,jaundice,Symptom (Side Effect) from SIDER
+SYM_245,neuropathy peripheral,Symptom (Side Effect) from SIDER
+SYM_246,skin lesion,Symptom (Side Effect) from SIDER
+SYM_247,skin disorder,Symptom (Side Effect) from SIDER
+SYM_248,discomfort,Symptom (Side Effect) from SIDER
+SYM_249,ill-defined disorder,Symptom (Side Effect) from SIDER
+SYM_250,hepatobiliary disease,Symptom (Side Effect) from SIDER
+SYM_251,transaminases increased,Symptom (Side Effect) from SIDER
+SYM_252,injection site reaction,Symptom (Side Effect) from SIDER
+SYM_253,hyperkalaemia,Symptom (Side Effect) from SIDER
+SYM_254,hypocalcaemia,Symptom (Side Effect) from SIDER
+SYM_255,apathy,Symptom (Side Effect) from SIDER
+SYM_256,flat affect,Symptom (Side Effect) from SIDER
+SYM_257,abdominal discomfort,Symptom (Side Effect) from SIDER
+SYM_258,dysarthria,Symptom (Side Effect) from SIDER
+SYM_259,abdominal pain upper,Symptom (Side Effect) from SIDER
+SYM_260,flatulence,Symptom (Side Effect) from SIDER
+SYM_261,gastrointestinal haemorrhage,Symptom (Side Effect) from SIDER
+SYM_262,hyponatraemia,Symptom (Side Effect) from SIDER
+SYM_263,ulcer,Symptom (Side Effect) from SIDER
+SYM_264,duodenal ulcer,Symptom (Side Effect) from SIDER
+SYM_265,dysgeusia,Symptom (Side Effect) from SIDER
+SYM_266,epistaxis,Symptom (Side Effect) from SIDER
+SYM_267,erythema multiforme,Symptom (Side Effect) from SIDER
+SYM_268,oesophagitis,Symptom (Side Effect) from SIDER
+SYM_269,aggression,Symptom (Side Effect) from SIDER
+SYM_270,drug hypersensitivity,Symptom (Side Effect) from SIDER
+SYM_271,osteoarthritis,Symptom (Side Effect) from SIDER
+SYM_272,paresis,Symptom (Side Effect) from SIDER
+SYM_273,psychotic disorder,Symptom (Side Effect) from SIDER
+SYM_274,amenorrhoea,Symptom (Side Effect) from SIDER
+SYM_275,amnesia,Symptom (Side Effect) from SIDER
+SYM_276,anger,Symptom (Side Effect) from SIDER
+SYM_277,congenital anomaly,Symptom (Side Effect) from SIDER
+SYM_278,developmental delay,Symptom (Side Effect) from SIDER
+SYM_279,angina pectoris,Symptom (Side Effect) from SIDER
+SYM_280,lung disorder,Symptom (Side Effect) from SIDER
+SYM_281,rhinitis,Symptom (Side Effect) from SIDER
+SYM_282,convulsion,Symptom (Side Effect) from SIDER
+SYM_283,tachycardia,Symptom (Side Effect) from SIDER
+SYM_284,thirst,Symptom (Side Effect) from SIDER
+SYM_285,coagulopathy,Symptom (Side Effect) from SIDER
+SYM_286,hallucination,Symptom (Side Effect) from SIDER
+SYM_287,ear pain,Symptom (Side Effect) from SIDER
+SYM_288,palmar erythema,Symptom (Side Effect) from SIDER
+SYM_289,anaemia megaloblastic,Symptom (Side Effect) from SIDER
+SYM_290,arachnoiditis,Symptom (Side Effect) from SIDER
+SYM_291,pleuritic pain,Symptom (Side Effect) from SIDER
+SYM_292,eczema,Symptom (Side Effect) from SIDER
+SYM_293,ichthyosis acquired,Symptom (Side Effect) from SIDER
+SYM_294,ichthyosis,Symptom (Side Effect) from SIDER
+SYM_295,petechiae,Symptom (Side Effect) from SIDER
+SYM_296,skin hyperpigmentation,Symptom (Side Effect) from SIDER
+SYM_297,chemical cystitis,Symptom (Side Effect) from SIDER
+SYM_298,gangrene,Symptom (Side Effect) from SIDER
+SYM_299,hypertension,Symptom (Side Effect) from SIDER
+SYM_300,piloerection,Symptom (Side Effect) from SIDER
+SYM_301,ventricular arrhythmia,Symptom (Side Effect) from SIDER
+SYM_302,breast cancer,Symptom (Side Effect) from SIDER
+SYM_303,vulvovaginal candidiasis,Symptom (Side Effect) from SIDER
+SYM_304,vulvovaginal mycotic infection,Symptom (Side Effect) from SIDER
+SYM_305,chorea,Symptom (Side Effect) from SIDER
+SYM_306,dysmenorrhoea,Symptom (Side Effect) from SIDER
+SYM_307,endometrial hyperplasia,Symptom (Side Effect) from SIDER
+SYM_308,epilepsy,Symptom (Side Effect) from SIDER
+SYM_309,bone disorder,Symptom (Side Effect) from SIDER
+SYM_310,breast disorder,Symptom (Side Effect) from SIDER
+SYM_311,bacteraemia,Symptom (Side Effect) from SIDER
+SYM_312,oesophageal stenosis,Symptom (Side Effect) from SIDER
+SYM_313,renal failure acute,Symptom (Side Effect) from SIDER
+SYM_314,pleural effusion,Symptom (Side Effect) from SIDER
+SYM_315,pneumonia,Symptom (Side Effect) from SIDER
+SYM_316,pneumonia aspiration,Symptom (Side Effect) from SIDER
+SYM_317,varicose vein,Symptom (Side Effect) from SIDER
+SYM_318,dermatitis contact,Symptom (Side Effect) from SIDER
+SYM_319,bacterial infection,Symptom (Side Effect) from SIDER
+SYM_320,candida infection,Symptom (Side Effect) from SIDER
+SYM_321,toxicity to various agents,Symptom (Side Effect) from SIDER
+SYM_322,conjunctivitis,Symptom (Side Effect) from SIDER
+SYM_323,pallor,Symptom (Side Effect) from SIDER
+SYM_324,sneezing,Symptom (Side Effect) from SIDER
+SYM_325,swelling,Symptom (Side Effect) from SIDER
+SYM_326,eosinophilia,Symptom (Side Effect) from SIDER
+SYM_327,cardiac failure,Symptom (Side Effect) from SIDER
+SYM_328,haematoma,Symptom (Side Effect) from SIDER
+SYM_329,haemorrhage,Symptom (Side Effect) from SIDER
+SYM_330,connective tissue disorder,Symptom (Side Effect) from SIDER
+SYM_331,dermatitis atopic,Symptom (Side Effect) from SIDER
+SYM_332,albuminuria,Symptom (Side Effect) from SIDER
+SYM_333,malabsorption,Symptom (Side Effect) from SIDER
+SYM_334,meniere's disease,Symptom (Side Effect) from SIDER
+SYM_335,nystagmus,Symptom (Side Effect) from SIDER
+SYM_336,oliguria,Symptom (Side Effect) from SIDER
+SYM_337,tinnitus,Symptom (Side Effect) from SIDER
+SYM_338,vertigo,Symptom (Side Effect) from SIDER
+SYM_339,lactic acidosis,Symptom (Side Effect) from SIDER
+SYM_340,contusion,Symptom (Side Effect) from SIDER
+SYM_341,gas gangrene,Symptom (Side Effect) from SIDER
+SYM_342,hemiplegia,Symptom (Side Effect) from SIDER
+SYM_343,haemoglobin,Symptom (Side Effect) from SIDER
+SYM_344,hyperglycaemia,Symptom (Side Effect) from SIDER
+SYM_345,cerebral artery embolism,Symptom (Side Effect) from SIDER
+SYM_346,craniosynostosis,Symptom (Side Effect) from SIDER
+SYM_347,myocardial infarction,Symptom (Side Effect) from SIDER
+SYM_348,acute coronary syndrome,Symptom (Side Effect) from SIDER
+SYM_349,muscle twitching,Symptom (Side Effect) from SIDER
+SYM_350,cardio-respiratory arrest,Symptom (Side Effect) from SIDER
+SYM_351,hypothermia,Symptom (Side Effect) from SIDER
+SYM_352,body temperature decreased,Symptom (Side Effect) from SIDER
+SYM_353,respiratory paralysis,Symptom (Side Effect) from SIDER
+SYM_354,shock,Symptom (Side Effect) from SIDER
+SYM_355,paralysis flaccid,Symptom (Side Effect) from SIDER
+SYM_356,stupor,Symptom (Side Effect) from SIDER
+SYM_357,depressed level of consciousness,Symptom (Side Effect) from SIDER
+SYM_358,pulmonary function test decreased,Symptom (Side Effect) from SIDER
+SYM_359,respiratory depression,Symptom (Side Effect) from SIDER
+SYM_360,poisoning,Symptom (Side Effect) from SIDER
+SYM_361,alkalosis,Symptom (Side Effect) from SIDER
+SYM_362,bronchopneumonia,Symptom (Side Effect) from SIDER
+SYM_363,acanthosis nigricans,Symptom (Side Effect) from SIDER
+SYM_364,hiccups,Symptom (Side Effect) from SIDER
+SYM_365,nasal congestion,Symptom (Side Effect) from SIDER
+SYM_366,aphthous stomatitis,Symptom (Side Effect) from SIDER
+SYM_367,local reaction,Symptom (Side Effect) from SIDER
+SYM_368,insomnia,Symptom (Side Effect) from SIDER
+SYM_369,methaemoglobinaemia,Symptom (Side Effect) from SIDER
+SYM_370,loss of consciousness,Symptom (Side Effect) from SIDER
+SYM_371,syncope,Symptom (Side Effect) from SIDER
+SYM_372,asphyxia,Symptom (Side Effect) from SIDER
+SYM_373,thrombocytopenia,Symptom (Side Effect) from SIDER
+SYM_374,vitamin b12 deficiency,Symptom (Side Effect) from SIDER
+SYM_375,photophobia,Symptom (Side Effect) from SIDER
+SYM_376,injection site necrosis,Symptom (Side Effect) from SIDER
+SYM_377,dysphagia,Symptom (Side Effect) from SIDER
+SYM_378,acute yellow liver atrophy,Symptom (Side Effect) from SIDER
+SYM_379,sideroblastic anaemia,Symptom (Side Effect) from SIDER
+SYM_380,gouty arthritis,Symptom (Side Effect) from SIDER
+SYM_381,gout,Symptom (Side Effect) from SIDER
+SYM_382,dysuria,Symptom (Side Effect) from SIDER
+SYM_383,marrow hyperplasia,Symptom (Side Effect) from SIDER
+SYM_384,hepatitis,Symptom (Side Effect) from SIDER
+SYM_385,hepatomegaly,Symptom (Side Effect) from SIDER
+SYM_386,haemolytic anaemia,Symptom (Side Effect) from SIDER
+SYM_387,ataxia,Symptom (Side Effect) from SIDER
+SYM_388,deafness,Symptom (Side Effect) from SIDER
+SYM_389,diplopia,Symptom (Side Effect) from SIDER
+SYM_390,bleeding time prolonged,Symptom (Side Effect) from SIDER
+SYM_391,disorientation,Symptom (Side Effect) from SIDER
+SYM_392,gastritis,Symptom (Side Effect) from SIDER
+SYM_393,pulmonary oedema,Symptom (Side Effect) from SIDER
+SYM_394,agitation,Symptom (Side Effect) from SIDER
+SYM_395,tenderness,Symptom (Side Effect) from SIDER
+SYM_396,throat tightness,Symptom (Side Effect) from SIDER
+SYM_397,induration,Symptom (Side Effect) from SIDER
+SYM_398,musculoskeletal chest pain,Symptom (Side Effect) from SIDER
+SYM_399,tourette's disorder,Symptom (Side Effect) from SIDER
+SYM_400,tremor,Symptom (Side Effect) from SIDER
+SYM_401,dysphoria,Symptom (Side Effect) from SIDER
+SYM_402,euphoric mood,Symptom (Side Effect) from SIDER
+SYM_403,erectile dysfunction,Symptom (Side Effect) from SIDER
+SYM_404,amyloidosis,Symptom (Side Effect) from SIDER
+SYM_405,autoimmune haemolytic anaemia,Symptom (Side Effect) from SIDER
+SYM_406,toxic epidermal necrolysis,Symptom (Side Effect) from SIDER
+SYM_407,renal tubular acidosis,Symptom (Side Effect) from SIDER
+SYM_408,road traffic accident,Symptom (Side Effect) from SIDER
+SYM_409,refractory anaemia with an excess of blasts,Symptom (Side Effect) from SIDER
+SYM_410,pneumothorax,Symptom (Side Effect) from SIDER
+SYM_411,neuropathic arthropathy,Symptom (Side Effect) from SIDER
+SYM_412,cognitive disorder,Symptom (Side Effect) from SIDER
+SYM_413,respiratory alkalosis,Symptom (Side Effect) from SIDER
+SYM_414,alveolitis allergic,Symptom (Side Effect) from SIDER
+SYM_415,cardiac output decreased,Symptom (Side Effect) from SIDER
+SYM_416,catatonia,Symptom (Side Effect) from SIDER
+SYM_417,pancreatitis acute,Symptom (Side Effect) from SIDER
+SYM_418,atelectasis,Symptom (Side Effect) from SIDER
+SYM_419,bladder neck obstruction,Symptom (Side Effect) from SIDER
+SYM_420,glycosuria,Symptom (Side Effect) from SIDER
+SYM_421,nervousness,Symptom (Side Effect) from SIDER
+SYM_422,tension,Symptom (Side Effect) from SIDER
+SYM_423,seasonal allergy,Symptom (Side Effect) from SIDER
+SYM_424,rhinitis seasonal,Symptom (Side Effect) from SIDER
+SYM_425,cheilitis,Symptom (Side Effect) from SIDER
+SYM_426,muscle contracture,Symptom (Side Effect) from SIDER
+SYM_427,anaphylactoid reaction,Symptom (Side Effect) from SIDER
+SYM_428,nephropathy toxic,Symptom (Side Effect) from SIDER
+SYM_429,urine output,Symptom (Side Effect) from SIDER
+SYM_430,blepharitis,Symptom (Side Effect) from SIDER
+SYM_431,cardiac tamponade,Symptom (Side Effect) from SIDER
+SYM_432,folliculitis,Symptom (Side Effect) from SIDER
+SYM_433,miliaria,Symptom (Side Effect) from SIDER
+SYM_434,skin atrophy,Symptom (Side Effect) from SIDER
+SYM_435,skin striae,Symptom (Side Effect) from SIDER
+SYM_436,leukoderma,Symptom (Side Effect) from SIDER
+SYM_437,dermatitis acneiform,Symptom (Side Effect) from SIDER
+SYM_438,acute phase reaction,Symptom (Side Effect) from SIDER
+SYM_439,bursitis,Symptom (Side Effect) from SIDER
+SYM_440,cholecystitis,Symptom (Side Effect) from SIDER
+SYM_441,colitis,Symptom (Side Effect) from SIDER
+SYM_442,colitis ulcerative,Symptom (Side Effect) from SIDER
+SYM_443,proctocolitis,Symptom (Side Effect) from SIDER
+SYM_444,cystitis noninfective,Symptom (Side Effect) from SIDER
+SYM_445,neoplasm malignant,Symptom (Side Effect) from SIDER
+SYM_446,neoplasm,Symptom (Side Effect) from SIDER
+SYM_447,peripheral sensory neuropathy,Symptom (Side Effect) from SIDER
+SYM_448,hypertrichosis,Symptom (Side Effect) from SIDER
+SYM_449,telangiectasia,Symptom (Side Effect) from SIDER
+SYM_450,cataract subcapsular,Symptom (Side Effect) from SIDER
+SYM_451,rash pustular,Symptom (Side Effect) from SIDER
+SYM_452,dermatitis exfoliative,Symptom (Side Effect) from SIDER
+SYM_453,cardiac flutter,Symptom (Side Effect) from SIDER
+SYM_454,infarction,Symptom (Side Effect) from SIDER
+SYM_455,adrenal insufficiency,Symptom (Side Effect) from SIDER
+SYM_456,goitre,Symptom (Side Effect) from SIDER
+SYM_457,hirsutism,Symptom (Side Effect) from SIDER
+SYM_458,muscle spasms,Symptom (Side Effect) from SIDER
+SYM_459,feeling hot,Symptom (Side Effect) from SIDER
+SYM_460,sudden death,Symptom (Side Effect) from SIDER
+SYM_461,dyskinesia,Symptom (Side Effect) from SIDER
+SYM_462,bundle branch block,Symptom (Side Effect) from SIDER
+SYM_463,disturbance in sexual arousal,Symptom (Side Effect) from SIDER
+SYM_464,libido decreased,Symptom (Side Effect) from SIDER
+SYM_465,delusion,Symptom (Side Effect) from SIDER
+SYM_466,mouth ulceration,Symptom (Side Effect) from SIDER
+SYM_467,stomatitis,Symptom (Side Effect) from SIDER
+SYM_468,liver function test abnormal,Symptom (Side Effect) from SIDER
+SYM_469,oropharyngeal discomfort,Symptom (Side Effect) from SIDER
+SYM_470,oropharyngeal pain,Symptom (Side Effect) from SIDER
+SYM_471,type iv hypersensitivity reaction,Symptom (Side Effect) from SIDER
+SYM_472,nail disorder,Symptom (Side Effect) from SIDER
+SYM_473,burning sensation,Symptom (Side Effect) from SIDER
+SYM_474,nail discolouration,Symptom (Side Effect) from SIDER
+SYM_475,onychoclasis,Symptom (Side Effect) from SIDER
+SYM_476,lymphadenitis,Symptom (Side Effect) from SIDER
+SYM_477,mucocutaneous candidiasis,Symptom (Side Effect) from SIDER
+SYM_478,cholestasis,Symptom (Side Effect) from SIDER
+SYM_479,laryngospasm,Symptom (Side Effect) from SIDER
+SYM_480,dysthymic disorder,Symptom (Side Effect) from SIDER
+SYM_481,diabetes mellitus,Symptom (Side Effect) from SIDER
+SYM_482,dermatitis bullous,Symptom (Side Effect) from SIDER
+SYM_483,eyelid ptosis,Symptom (Side Effect) from SIDER
+SYM_484,blepharospasm,Symptom (Side Effect) from SIDER
+SYM_485,angina unstable,Symptom (Side Effect) from SIDER
+SYM_486,aortic valve stenosis,Symptom (Side Effect) from SIDER
+SYM_487,cerebrovascular disorder,Symptom (Side Effect) from SIDER
+SYM_488,coronary artery thrombosis,Symptom (Side Effect) from SIDER
+SYM_489,breast feeding,Symptom (Side Effect) from SIDER
+SYM_490,varicella,Symptom (Side Effect) from SIDER
+SYM_491,atrial flutter,Symptom (Side Effect) from SIDER
+SYM_492,anaemia macrocytic,Symptom (Side Effect) from SIDER
+SYM_493,skin cancer,Symptom (Side Effect) from SIDER
+SYM_494,oral herpes,Symptom (Side Effect) from SIDER
+SYM_495,iridocyclitis,Symptom (Side Effect) from SIDER
+SYM_496,vitiligo,Symptom (Side Effect) from SIDER
+SYM_497,application site reaction,Symptom (Side Effect) from SIDER
+SYM_498,dry skin,Symptom (Side Effect) from SIDER
+SYM_499,anosmia,Symptom (Side Effect) from SIDER
+SYM_500,rheumatoid arthritis,Symptom (Side Effect) from SIDER
+SYM_501,acquired immunodeficiency syndrome,Symptom (Side Effect) from SIDER
+SYM_502,autoimmune disorder,Symptom (Side Effect) from SIDER
+SYM_503,hyperadrenocorticism,Symptom (Side Effect) from SIDER
+SYM_504,cushing's syndrome,Symptom (Side Effect) from SIDER
+SYM_505,glaucoma,Symptom (Side Effect) from SIDER
+SYM_506,blood disorder,Symptom (Side Effect) from SIDER
+SYM_507,hepatic encephalopathy,Symptom (Side Effect) from SIDER
+SYM_508,hypocalciuria,Symptom (Side Effect) from SIDER
+SYM_509,hypokalaemia,Symptom (Side Effect) from SIDER
+SYM_510,orthostatic hypotension,Symptom (Side Effect) from SIDER
+SYM_511,respiratory distress,Symptom (Side Effect) from SIDER
+SYM_512,oral discomfort,Symptom (Side Effect) from SIDER
+SYM_513,cardiac valve disease,Symptom (Side Effect) from SIDER
+SYM_514,heat stroke,Symptom (Side Effect) from SIDER
+SYM_515,mydriasis,Symptom (Side Effect) from SIDER
+SYM_516,ileus paralytic,Symptom (Side Effect) from SIDER
+SYM_517,nephropathy,Symptom (Side Effect) from SIDER
+SYM_518,laryngeal oedema,Symptom (Side Effect) from SIDER
+SYM_519,serum sickness,Symptom (Side Effect) from SIDER
+SYM_520,nasopharyngitis,Symptom (Side Effect) from SIDER
+SYM_521,lip swelling,Symptom (Side Effect) from SIDER
+SYM_522,hypertrophic cardiomyopathy,Symptom (Side Effect) from SIDER
+SYM_523,pupils unequal,Symptom (Side Effect) from SIDER
+SYM_524,asthenopia,Symptom (Side Effect) from SIDER
+SYM_525,eructation,Symptom (Side Effect) from SIDER
+SYM_526,miosis,Symptom (Side Effect) from SIDER
+SYM_527,salivary hypersecretion,Symptom (Side Effect) from SIDER
+SYM_528,pollakiuria,Symptom (Side Effect) from SIDER
+SYM_529,micturition urgency,Symptom (Side Effect) from SIDER
+SYM_530,haematochezia,Symptom (Side Effect) from SIDER
+SYM_531,emotional disorder,Symptom (Side Effect) from SIDER
+SYM_532,acromegaly,Symptom (Side Effect) from SIDER
+SYM_533,cerebrospinal fluid leakage,Symptom (Side Effect) from SIDER
+SYM_534,oral candidiasis,Symptom (Side Effect) from SIDER
+SYM_535,gynaecomastia,Symptom (Side Effect) from SIDER
+SYM_536,aphonia,Symptom (Side Effect) from SIDER
+SYM_537,claustrophobia,Symptom (Side Effect) from SIDER
+SYM_538,temperature intolerance,Symptom (Side Effect) from SIDER
+SYM_539,addison's disease,Symptom (Side Effect) from SIDER
+SYM_540,anhidrosis,Symptom (Side Effect) from SIDER
+SYM_541,failure to thrive,Symptom (Side Effect) from SIDER
+SYM_542,atrioventricular dissociation,Symptom (Side Effect) from SIDER
+SYM_543,skin irritation,Symptom (Side Effect) from SIDER
+SYM_544,koebner phenomenon,Symptom (Side Effect) from SIDER
+SYM_545,instillation site pain,Symptom (Side Effect) from SIDER
+SYM_546,application site pain,Symptom (Side Effect) from SIDER
+SYM_547,renal tubular necrosis,Symptom (Side Effect) from SIDER
+SYM_548,leukocytosis,Symptom (Side Effect) from SIDER
+SYM_549,hepatocellular injury,Symptom (Side Effect) from SIDER
+SYM_550,liver disorder,Symptom (Side Effect) from SIDER
+SYM_551,foetor hepaticus,Symptom (Side Effect) from SIDER
+SYM_552,nephritis,Symptom (Side Effect) from SIDER
+SYM_553,herpes zoster,Symptom (Side Effect) from SIDER
+SYM_554,hyperaesthesia,Symptom (Side Effect) from SIDER
+SYM_555,mediastinal disorder,Symptom (Side Effect) from SIDER
+SYM_556,iritis,Symptom (Side Effect) from SIDER
+SYM_557,retinal detachment,Symptom (Side Effect) from SIDER
+SYM_558,adams-stokes syndrome,Symptom (Side Effect) from SIDER
+SYM_559,eye pruritus,Symptom (Side Effect) from SIDER
+SYM_560,neutropenia,Symptom (Side Effect) from SIDER
+SYM_561,bruxism,Symptom (Side Effect) from SIDER
+SYM_562,drug eruption,Symptom (Side Effect) from SIDER
+SYM_563,conversion disorder,Symptom (Side Effect) from SIDER
+SYM_564,pancytopenia,Symptom (Side Effect) from SIDER
+SYM_565,brain abscess,Symptom (Side Effect) from SIDER
+SYM_566,hypoglycaemia,Symptom (Side Effect) from SIDER
+SYM_567,dermatitis diaper,Symptom (Side Effect) from SIDER
+SYM_568,adenoma benign,Symptom (Side Effect) from SIDER
+SYM_569,appendicitis,Symptom (Side Effect) from SIDER
+SYM_570,cystitis,Symptom (Side Effect) from SIDER
+SYM_571,bladder pain,Symptom (Side Effect) from SIDER
+SYM_572,tongue coated,Symptom (Side Effect) from SIDER
+SYM_573,multiple fractures,Symptom (Side Effect) from SIDER
+SYM_574,fracture,Symptom (Side Effect) from SIDER
+SYM_575,gingival bleeding,Symptom (Side Effect) from SIDER
+SYM_576,gingival hyperplasia,Symptom (Side Effect) from SIDER
+SYM_577,hunger,Symptom (Side Effect) from SIDER
+SYM_578,inappropriate antidiuretic hormone secretion,Symptom (Side Effect) from SIDER
+SYM_579,jaundice cholestatic,Symptom (Side Effect) from SIDER
+SYM_580,ingrowing nail,Symptom (Side Effect) from SIDER
+SYM_581,ventricular tachycardia,Symptom (Side Effect) from SIDER
+SYM_582,respiratory acidosis,Symptom (Side Effect) from SIDER
+SYM_583,anthrax,Symptom (Side Effect) from SIDER
+SYM_584,azoospermia,Symptom (Side Effect) from SIDER
+SYM_585,cerebral arteritis,Symptom (Side Effect) from SIDER
+SYM_586,clonus,Symptom (Side Effect) from SIDER
+SYM_587,coronary artery disease,Symptom (Side Effect) from SIDER
+SYM_588,abortion spontaneous,Symptom (Side Effect) from SIDER
+SYM_589,abnormal behaviour,Symptom (Side Effect) from SIDER
+SYM_590,pain in extremity,Symptom (Side Effect) from SIDER
+SYM_591,endocrine disorder,Symptom (Side Effect) from SIDER
+SYM_592,hair disorder,Symptom (Side Effect) from SIDER
+SYM_593,opportunistic infection,Symptom (Side Effect) from SIDER
+SYM_594,osteoporosis,Symptom (Side Effect) from SIDER
+SYM_595,enteritis,Symptom (Side Effect) from SIDER
+SYM_596,acute abdomen,Symptom (Side Effect) from SIDER
+SYM_597,limb reduction defect,Symptom (Side Effect) from SIDER
+SYM_598,anencephaly,Symptom (Side Effect) from SIDER
+SYM_599,anal atresia,Symptom (Side Effect) from SIDER
+SYM_600,coarctation of the aorta,Symptom (Side Effect) from SIDER
+SYM_601,astrocytoma,Symptom (Side Effect) from SIDER
+SYM_602,aneurysm,Symptom (Side Effect) from SIDER
+SYM_603,apraxia,Symptom (Side Effect) from SIDER
+SYM_604,alcohol poisoning,Symptom (Side Effect) from SIDER
+SYM_605,dry mouth,Symptom (Side Effect) from SIDER
+SYM_606,ocular hyperaemia,Symptom (Side Effect) from SIDER
+SYM_607,bone marrow disorder,Symptom (Side Effect) from SIDER
+SYM_608,grand mal convulsion,Symptom (Side Effect) from SIDER
+SYM_609,respiratory failure,Symptom (Side Effect) from SIDER
+SYM_610,ulcerative keratitis,Symptom (Side Effect) from SIDER
+SYM_611,conjunctivitis allergic,Symptom (Side Effect) from SIDER
+SYM_612,gastroenteritis,Symptom (Side Effect) from SIDER
+SYM_613,hyperaemia,Symptom (Side Effect) from SIDER
+SYM_614,acne,Symptom (Side Effect) from SIDER
+SYM_615,bartholin's cyst,Symptom (Side Effect) from SIDER
+SYM_616,carpal tunnel syndrome,Symptom (Side Effect) from SIDER
+SYM_617,anoxia,Symptom (Side Effect) from SIDER
+SYM_618,infectious mononucleosis,Symptom (Side Effect) from SIDER
+SYM_619,infertility male,Symptom (Side Effect) from SIDER
+SYM_620,influenza,Symptom (Side Effect) from SIDER
+SYM_621,renal papillary necrosis,Symptom (Side Effect) from SIDER
+SYM_622,nephrotic syndrome,Symptom (Side Effect) from SIDER
+SYM_623,pancreatitis,Symptom (Side Effect) from SIDER
+SYM_624,chondropathy,Symptom (Side Effect) from SIDER
+SYM_625,cerebellar syndrome,Symptom (Side Effect) from SIDER
+SYM_626,depersonalisation,Symptom (Side Effect) from SIDER
+SYM_627,fructose intolerance,Symptom (Side Effect) from SIDER
+SYM_628,furuncle,Symptom (Side Effect) from SIDER
+SYM_629,herpes simplex,Symptom (Side Effect) from SIDER
+SYM_630,diabetic ketoacidosis,Symptom (Side Effect) from SIDER
+SYM_631,nephrolithiasis,Symptom (Side Effect) from SIDER
+SYM_632,pelvic pain,Symptom (Side Effect) from SIDER
+SYM_633,wheezing,Symptom (Side Effect) from SIDER
+SYM_634,cleft palate,Symptom (Side Effect) from SIDER
+SYM_635,endophthalmitis,Symptom (Side Effect) from SIDER
+SYM_636,panophthalmitis,Symptom (Side Effect) from SIDER
+SYM_637,episcleritis,Symptom (Side Effect) from SIDER
+SYM_638,eye infection,Symptom (Side Effect) from SIDER
+SYM_639,uveitis,Symptom (Side Effect) from SIDER
+SYM_640,weight increased,Symptom (Side Effect) from SIDER
+SYM_641,arteriospasm coronary,Symptom (Side Effect) from SIDER
+SYM_642,lacrimation increased,Symptom (Side Effect) from SIDER
+SYM_643,breath odour,Symptom (Side Effect) from SIDER
+SYM_644,neuritis,Symptom (Side Effect) from SIDER
+SYM_645,sensory loss,Symptom (Side Effect) from SIDER
+SYM_646,optic neuritis,Symptom (Side Effect) from SIDER
+SYM_647,drooling,Symptom (Side Effect) from SIDER
+SYM_648,sinus arrhythmia,Symptom (Side Effect) from SIDER
+SYM_649,arteritis,Symptom (Side Effect) from SIDER
+SYM_650,arterial insufficiency,Symptom (Side Effect) from SIDER
+SYM_651,muscle contractions involuntary,Symptom (Side Effect) from SIDER
+SYM_652,hyperventilation,Symptom (Side Effect) from SIDER
+SYM_653,adjustment disorder,Symptom (Side Effect) from SIDER
+SYM_654,urinary tract infection,Symptom (Side Effect) from SIDER
+SYM_655,myocardial ischaemia,Symptom (Side Effect) from SIDER
+SYM_656,hyperpyrexia,Symptom (Side Effect) from SIDER
+SYM_657,blood pressure increased,Symptom (Side Effect) from SIDER
+SYM_658,haematemesis,Symptom (Side Effect) from SIDER
+SYM_659,prurigo,Symptom (Side Effect) from SIDER
+SYM_660,incontinence,Symptom (Side Effect) from SIDER
+SYM_661,anophthalmos,Symptom (Side Effect) from SIDER
+SYM_662,keratitis,Symptom (Side Effect) from SIDER
+SYM_663,anxiety disorder,Symptom (Side Effect) from SIDER
+SYM_664,hypocapnia,Symptom (Side Effect) from SIDER
+SYM_665,carbon dioxide decreased,Symptom (Side Effect) from SIDER
+SYM_666,hepatic failure,Symptom (Side Effect) from SIDER
+SYM_667,hepatic necrosis,Symptom (Side Effect) from SIDER
+SYM_668,liver injury,Symptom (Side Effect) from SIDER
+SYM_669,traumatic liver injury,Symptom (Side Effect) from SIDER
+SYM_670,pharyngitis,Symptom (Side Effect) from SIDER
+SYM_671,sinusitis,Symptom (Side Effect) from SIDER
+SYM_672,upper respiratory tract infection,Symptom (Side Effect) from SIDER
+SYM_673,dwarfism,Symptom (Side Effect) from SIDER
+SYM_674,hypercalciuria,Symptom (Side Effect) from SIDER
+SYM_675,mental disability,Symptom (Side Effect) from SIDER
+SYM_676,mental retardation,Symptom (Side Effect) from SIDER
+SYM_677,nephrocalcinosis,Symptom (Side Effect) from SIDER
+SYM_678,nocturia,Symptom (Side Effect) from SIDER
+SYM_679,urine output increased,Symptom (Side Effect) from SIDER
+SYM_680,oesophageal spasm,Symptom (Side Effect) from SIDER
+SYM_681,myasthenia gravis,Symptom (Side Effect) from SIDER
+SYM_682,localised oedema,Symptom (Side Effect) from SIDER
+SYM_683,ischaemia,Symptom (Side Effect) from SIDER
+SYM_684,emotional distress,Symptom (Side Effect) from SIDER
+SYM_685,chlamydial infection,Symptom (Side Effect) from SIDER
+SYM_686,stevens-johnson syndrome,Symptom (Side Effect) from SIDER
+SYM_687,torsade de pointes,Symptom (Side Effect) from SIDER
+SYM_688,breast swelling,Symptom (Side Effect) from SIDER
+SYM_689,erythema nodosum,Symptom (Side Effect) from SIDER
+SYM_690,gallbladder disorder,Symptom (Side Effect) from SIDER
+SYM_691,chloasma,Symptom (Side Effect) from SIDER
+SYM_692,pulmonary embolism,Symptom (Side Effect) from SIDER
+SYM_693,cerebrovascular accident,Symptom (Side Effect) from SIDER
+SYM_694,malnutrition,Symptom (Side Effect) from SIDER
+SYM_695,gingival hypertrophy,Symptom (Side Effect) from SIDER
+SYM_696,systemic lupus erythematosus,Symptom (Side Effect) from SIDER
+SYM_697,non-hodgkin's lymphoma,Symptom (Side Effect) from SIDER
+SYM_698,lymphoma,Symptom (Side Effect) from SIDER
+SYM_699,arteriosclerosis,Symptom (Side Effect) from SIDER
+SYM_700,aspergillus infection,Symptom (Side Effect) from SIDER
+SYM_701,transient ischaemic attack,Symptom (Side Effect) from SIDER
+SYM_702,exophthalmos,Symptom (Side Effect) from SIDER
+SYM_703,faecalith,Symptom (Side Effect) from SIDER
+SYM_704,faecaloma,Symptom (Side Effect) from SIDER
+SYM_705,capillary fragility,Symptom (Side Effect) from SIDER
+SYM_706,conjunctival haemorrhage,Symptom (Side Effect) from SIDER
+SYM_707,scotoma,Symptom (Side Effect) from SIDER
+SYM_708,viral infection,Symptom (Side Effect) from SIDER
+SYM_709,cerebellar ataxia,Symptom (Side Effect) from SIDER
+SYM_710,coma hepatic,Symptom (Side Effect) from SIDER
+SYM_711,skin discolouration,Symptom (Side Effect) from SIDER
+SYM_712,agoraphobia,Symptom (Side Effect) from SIDER
+SYM_713,ear disorder,Symptom (Side Effect) from SIDER
+SYM_714,cholelithiasis,Symptom (Side Effect) from SIDER
+SYM_715,fat necrosis,Symptom (Side Effect) from SIDER
+SYM_716,alcoholism,Symptom (Side Effect) from SIDER
+SYM_717,alcohol abuse,Symptom (Side Effect) from SIDER
+SYM_718,photosensitivity reaction,Symptom (Side Effect) from SIDER
+SYM_719,trisomy 21,Symptom (Side Effect) from SIDER
+SYM_720,vascular purpura,Symptom (Side Effect) from SIDER
+SYM_721,purpura,Symptom (Side Effect) from SIDER
+SYM_722,rosacea,Symptom (Side Effect) from SIDER
+SYM_723,cataract,Symptom (Side Effect) from SIDER
+SYM_724,dermatomyositis,Symptom (Side Effect) from SIDER
+SYM_725,conjunctival hyperaemia,Symptom (Side Effect) from SIDER
+SYM_726,anaemia neonatal,Symptom (Side Effect) from SIDER
+SYM_727,retrograde amnesia,Symptom (Side Effect) from SIDER
+SYM_728,renal failure,Symptom (Side Effect) from SIDER
+SYM_729,artery dissection,Symptom (Side Effect) from SIDER
+SYM_730,arteriovenous fistula,Symptom (Side Effect) from SIDER
+SYM_731,colon cancer,Symptom (Side Effect) from SIDER
+SYM_732,cerebral infarction,Symptom (Side Effect) from SIDER
+SYM_733,myoclonus,Symptom (Side Effect) from SIDER
+SYM_734,carbon dioxide increased,Symptom (Side Effect) from SIDER
+SYM_735,hypercapnia,Symptom (Side Effect) from SIDER
+SYM_736,hyperbilirubinaemia,Symptom (Side Effect) from SIDER
+SYM_737,eye haemorrhage,Symptom (Side Effect) from SIDER
+SYM_738,eyelid disorder,Symptom (Side Effect) from SIDER
+SYM_739,tachycardia foetal,Symptom (Side Effect) from SIDER
+SYM_740,ileus,Symptom (Side Effect) from SIDER
+SYM_741,inflammation,Symptom (Side Effect) from SIDER
+SYM_742,periorbital oedema,Symptom (Side Effect) from SIDER
+SYM_743,conjunctival oedema,Symptom (Side Effect) from SIDER
+SYM_744,collagen disorder,Symptom (Side Effect) from SIDER
+SYM_745,diabetic retinopathy,Symptom (Side Effect) from SIDER
+SYM_746,ophthalmic herpes simplex,Symptom (Side Effect) from SIDER
+SYM_747,eye pain,Symptom (Side Effect) from SIDER
+SYM_748,eyelid oedema,Symptom (Side Effect) from SIDER
+SYM_749,visual impairment,Symptom (Side Effect) from SIDER
+SYM_750,priapism,Symptom (Side Effect) from SIDER
+SYM_751,urinary retention,Symptom (Side Effect) from SIDER
+SYM_752,necrotising colitis,Symptom (Side Effect) from SIDER
+SYM_753,necrotising enterocolitis neonatal,Symptom (Side Effect) from SIDER
+SYM_754,skin candida,Symptom (Side Effect) from SIDER
+SYM_755,erythromelalgia,Symptom (Side Effect) from SIDER
+SYM_756,dental caries,Symptom (Side Effect) from SIDER
+SYM_757,refractory cytopenia with unilineage dysplasia,Symptom (Side Effect) from SIDER
+SYM_758,fibrosis,Symptom (Side Effect) from SIDER
+SYM_759,porphyrin metabolism disorder,Symptom (Side Effect) from SIDER
+SYM_760,chemical injury,Symptom (Side Effect) from SIDER
+SYM_761,burns second degree,Symptom (Side Effect) from SIDER
+SYM_762,menorrhagia,Symptom (Side Effect) from SIDER
+SYM_763,vision blurred,Symptom (Side Effect) from SIDER
+SYM_764,abortion missed,Symptom (Side Effect) from SIDER
+SYM_765,impaired healing,Symptom (Side Effect) from SIDER
+SYM_766,nerve injury,Symptom (Side Effect) from SIDER
+SYM_767,sensation of foreign body,Symptom (Side Effect) from SIDER
+SYM_768,compartment syndrome,Symptom (Side Effect) from SIDER
+SYM_769,aortic valve incompetence,Symptom (Side Effect) from SIDER
+SYM_770,adenovirus infection,Symptom (Side Effect) from SIDER
+SYM_771,pyuria,Symptom (Side Effect) from SIDER
+SYM_772,ephelides,Symptom (Side Effect) from SIDER
+SYM_773,solar lentigo,Symptom (Side Effect) from SIDER
+SYM_774,effusion,Symptom (Side Effect) from SIDER
+SYM_775,peliosis hepatis,Symptom (Side Effect) from SIDER
+SYM_776,polycythaemia,Symptom (Side Effect) from SIDER
+SYM_777,injury,Symptom (Side Effect) from SIDER
+SYM_778,physical assault,Symptom (Side Effect) from SIDER
+SYM_779,athetosis,Symptom (Side Effect) from SIDER
+SYM_780,ectopic acth syndrome,Symptom (Side Effect) from SIDER
+SYM_781,patent ductus arteriosus,Symptom (Side Effect) from SIDER
+SYM_782,ventricular fibrillation,Symptom (Side Effect) from SIDER
+SYM_783,pericardial effusion,Symptom (Side Effect) from SIDER
+SYM_784,pericarditis,Symptom (Side Effect) from SIDER
+SYM_785,leukocytoclastic vasculitis,Symptom (Side Effect) from SIDER
+SYM_786,allergic granulomatous angiitis,Symptom (Side Effect) from SIDER
+SYM_787,cheyne-stokes respiration,Symptom (Side Effect) from SIDER
+SYM_788,multiple congenital abnormalities,Symptom (Side Effect) from SIDER
+SYM_789,dementia alzheimer's type,Symptom (Side Effect) from SIDER
+SYM_790,epididymitis,Symptom (Side Effect) from SIDER
+SYM_791,dysphonia,Symptom (Side Effect) from SIDER
+SYM_792,hyperlipidaemia,Symptom (Side Effect) from SIDER
+SYM_793,hypertrophy,Symptom (Side Effect) from SIDER
+SYM_794,prinzmetal angina,Symptom (Side Effect) from SIDER
+SYM_795,arthropathy,Symptom (Side Effect) from SIDER
+SYM_796,fungal skin infection,Symptom (Side Effect) from SIDER
+SYM_797,delirium tremens,Symptom (Side Effect) from SIDER
+SYM_798,anovulatory cycle,Symptom (Side Effect) from SIDER
+SYM_799,uterine cervical erosion,Symptom (Side Effect) from SIDER
+SYM_800,acute tonsillitis,Symptom (Side Effect) from SIDER
+SYM_801,diarrhoea haemorrhagic,Symptom (Side Effect) from SIDER
+SYM_802,swelling face,Symptom (Side Effect) from SIDER
+SYM_803,nodule,Symptom (Side Effect) from SIDER
+SYM_804,dyshidrotic eczema,Symptom (Side Effect) from SIDER
+SYM_805,papule,Symptom (Side Effect) from SIDER
+SYM_806,leukaemia,Symptom (Side Effect) from SIDER
+SYM_807,adenocarcinoma,Symptom (Side Effect) from SIDER
+SYM_808,muscular weakness,Symptom (Side Effect) from SIDER
+SYM_809,paralysis,Symptom (Side Effect) from SIDER
+SYM_810,sedation,Symptom (Side Effect) from SIDER
+SYM_811,cachexia,Symptom (Side Effect) from SIDER
+SYM_812,extrapyramidal disorder,Symptom (Side Effect) from SIDER
+SYM_813,hypertriglyceridaemia,Symptom (Side Effect) from SIDER
+SYM_814,blood triglycerides increased,Symptom (Side Effect) from SIDER
+SYM_815,meningitis aseptic,Symptom (Side Effect) from SIDER
+SYM_816,sulphaemoglobinaemia,Symptom (Side Effect) from SIDER
+SYM_817,gastrointestinal tract irritation,Symptom (Side Effect) from SIDER
+SYM_818,drug abuse,Symptom (Side Effect) from SIDER
+SYM_819,metabolic encephalopathy,Symptom (Side Effect) from SIDER
+SYM_820,vitreous floaters,Symptom (Side Effect) from SIDER
+SYM_821,bladder cancer,Symptom (Side Effect) from SIDER
+SYM_822,bladder neoplasm,Symptom (Side Effect) from SIDER
+SYM_823,balanoposthitis,Symptom (Side Effect) from SIDER
+SYM_824,meningism,Symptom (Side Effect) from SIDER
+SYM_825,thrombophlebitis,Symptom (Side Effect) from SIDER
+SYM_826,musculoskeletal stiffness,Symptom (Side Effect) from SIDER
+SYM_827,nuchal rigidity,Symptom (Side Effect) from SIDER
+SYM_828,azotaemia,Symptom (Side Effect) from SIDER
+SYM_829,abdominal neoplasm,Symptom (Side Effect) from SIDER
+SYM_830,bronchiolitis,Symptom (Side Effect) from SIDER
+SYM_831,skin sensitisation,Symptom (Side Effect) from SIDER
+SYM_832,pulmonary eosinophilia,Symptom (Side Effect) from SIDER
+SYM_833,atrophic glossitis,Symptom (Side Effect) from SIDER
+SYM_834,withdrawal syndrome,Symptom (Side Effect) from SIDER
+SYM_835,thinking abnormal,Symptom (Side Effect) from SIDER
+SYM_836,acrodynia,Symptom (Side Effect) from SIDER
+SYM_837,albinism,Symptom (Side Effect) from SIDER
+SYM_838,adhesion,Symptom (Side Effect) from SIDER
+SYM_839,tubulointerstitial nephritis,Symptom (Side Effect) from SIDER
+SYM_840,partner stress,Symptom (Side Effect) from SIDER
+SYM_841,appetite disorder,Symptom (Side Effect) from SIDER
+SYM_842,squamous cell carcinoma,Symptom (Side Effect) from SIDER
+SYM_843,hypertonia,Symptom (Side Effect) from SIDER
+SYM_844,culture negative,Symptom (Side Effect) from SIDER
+SYM_845,conjunctival irritation,Symptom (Side Effect) from SIDER
+SYM_846,haemorrhagic disorder,Symptom (Side Effect) from SIDER
+SYM_847,facial pain,Symptom (Side Effect) from SIDER
+SYM_848,impetigo,Symptom (Side Effect) from SIDER
+SYM_849,sympathomimetic effect,Symptom (Side Effect) from SIDER
+SYM_850,enuresis,Symptom (Side Effect) from SIDER
+SYM_851,cervical dysplasia,Symptom (Side Effect) from SIDER
+SYM_852,pericardial haemorrhage,Symptom (Side Effect) from SIDER
+SYM_853,haemoptysis,Symptom (Side Effect) from SIDER
+SYM_854,hypercholesterolaemia,Symptom (Side Effect) from SIDER
+SYM_855,cyst,Symptom (Side Effect) from SIDER
+SYM_856,acne cystic,Symptom (Side Effect) from SIDER
+SYM_857,agnosia,Symptom (Side Effect) from SIDER
+SYM_858,melaena,Symptom (Side Effect) from SIDER
+SYM_859,rhabdomyolysis,Symptom (Side Effect) from SIDER
+SYM_860,angle closure glaucoma,Symptom (Side Effect) from SIDER
+SYM_861,opisthotonus,Symptom (Side Effect) from SIDER
+SYM_862,blood alkaline phosphatase increased,Symptom (Side Effect) from SIDER
+SYM_863,muscle rigidity,Symptom (Side Effect) from SIDER
+SYM_864,blood copper decreased,Symptom (Side Effect) from SIDER
+SYM_865,copper deficiency,Symptom (Side Effect) from SIDER
+SYM_866,chronic obstructive pulmonary disease,Symptom (Side Effect) from SIDER
+SYM_867,bronchial hyperreactivity,Symptom (Side Effect) from SIDER
+SYM_868,virilism,Symptom (Side Effect) from SIDER
+SYM_869,adrenal disorder,Symptom (Side Effect) from SIDER
+SYM_870,cervical incompetence,Symptom (Side Effect) from SIDER
+SYM_871,intraocular pressure increased,Symptom (Side Effect) from SIDER
+SYM_872,keratopathy,Symptom (Side Effect) from SIDER
+SYM_873,punctate keratitis,Symptom (Side Effect) from SIDER
+SYM_874,dry eye,Symptom (Side Effect) from SIDER
+SYM_875,vasospasm,Symptom (Side Effect) from SIDER
+SYM_876,hypoxia,Symptom (Side Effect) from SIDER
+SYM_877,hypoventilation,Symptom (Side Effect) from SIDER
+SYM_878,application site rash,Symptom (Side Effect) from SIDER
+SYM_879,application site erythema,Symptom (Side Effect) from SIDER
+SYM_880,application site discolouration,Symptom (Side Effect) from SIDER
+SYM_881,procedural pain,Symptom (Side Effect) from SIDER
+SYM_882,flank pain,Symptom (Side Effect) from SIDER
+SYM_883,drug tolerance,Symptom (Side Effect) from SIDER
+SYM_884,myopia,Symptom (Side Effect) from SIDER
+SYM_885,lenticular opacities,Symptom (Side Effect) from SIDER
+SYM_886,pharyngitis streptococcal,Symptom (Side Effect) from SIDER
+SYM_887,neurogenic bladder,Symptom (Side Effect) from SIDER
+SYM_888,pustular psoriasis,Symptom (Side Effect) from SIDER
+SYM_889,vertebrobasilar insufficiency,Symptom (Side Effect) from SIDER
+SYM_890,libido increased,Symptom (Side Effect) from SIDER
+SYM_891,arcus lipoides,Symptom (Side Effect) from SIDER
+SYM_892,hypophosphataemia,Symptom (Side Effect) from SIDER
+SYM_893,tooth injury,Symptom (Side Effect) from SIDER
+SYM_894,abortion infected,Symptom (Side Effect) from SIDER
+SYM_895,vaginal discharge,Symptom (Side Effect) from SIDER
+SYM_896,pelvic infection,Symptom (Side Effect) from SIDER
+SYM_897,ectopic pregnancy,Symptom (Side Effect) from SIDER
+SYM_898,vaginal infection,Symptom (Side Effect) from SIDER
+SYM_899,vaginal inflammation,Symptom (Side Effect) from SIDER
+SYM_900,epigastric discomfort,Symptom (Side Effect) from SIDER
+SYM_901,granuloma,Symptom (Side Effect) from SIDER
+SYM_902,intestinal perforation,Symptom (Side Effect) from SIDER
+SYM_903,peritonitis,Symptom (Side Effect) from SIDER
+SYM_904,barium impaction,Symptom (Side Effect) from SIDER
+SYM_905,hereditary angioedema,Symptom (Side Effect) from SIDER
+SYM_906,congenital hypothyroidism,Symptom (Side Effect) from SIDER
+SYM_907,hyperparathyroidism secondary,Symptom (Side Effect) from SIDER
+SYM_908,hepatitis toxic,Symptom (Side Effect) from SIDER
+SYM_909,subcutaneous abscess,Symptom (Side Effect) from SIDER
+SYM_910,skin necrosis,Symptom (Side Effect) from SIDER
+SYM_911,pituitary haemorrhage,Symptom (Side Effect) from SIDER
+SYM_912,snoring,Symptom (Side Effect) from SIDER
+SYM_913,vascular pain,Symptom (Side Effect) from SIDER
+SYM_914,disinhibition,Symptom (Side Effect) from SIDER
+SYM_915,ventricular extrasystoles,Symptom (Side Effect) from SIDER
+SYM_916,blood pressure systolic increased,Symptom (Side Effect) from SIDER
+SYM_917,hypotonia,Symptom (Side Effect) from SIDER
+SYM_918,muscle relaxant therapy,Symptom (Side Effect) from SIDER
+SYM_919,muscle atrophy,Symptom (Side Effect) from SIDER
+SYM_920,myopathy,Symptom (Side Effect) from SIDER
+SYM_921,anorectal disorder,Symptom (Side Effect) from SIDER
+SYM_922,intussusception,Symptom (Side Effect) from SIDER
+SYM_923,fungal infection,Symptom (Side Effect) from SIDER
+SYM_924,growth retardation,Symptom (Side Effect) from SIDER
+SYM_925,corneal abrasion,Symptom (Side Effect) from SIDER
+SYM_926,vulvovaginal burning sensation,Symptom (Side Effect) from SIDER
+SYM_927,scab,Symptom (Side Effect) from SIDER
+SYM_928,pain of skin,Symptom (Side Effect) from SIDER
+SYM_929,pneumatosis intestinalis,Symptom (Side Effect) from SIDER
+SYM_930,pneumoperitoneum,Symptom (Side Effect) from SIDER
+SYM_931,glossodynia,Symptom (Side Effect) from SIDER
+SYM_932,ocular discomfort,Symptom (Side Effect) from SIDER
+SYM_933,foetal disorder,Symptom (Side Effect) from SIDER
+SYM_934,fanconi syndrome,Symptom (Side Effect) from SIDER
+SYM_935,renal tubular disorder,Symptom (Side Effect) from SIDER
+SYM_936,corneal disorder,Symptom (Side Effect) from SIDER
+SYM_937,retinal disorder,Symptom (Side Effect) from SIDER
+SYM_938,eyelid bleeding,Symptom (Side Effect) from SIDER
+SYM_939,fistula,Symptom (Side Effect) from SIDER
+SYM_940,localised infection,Symptom (Side Effect) from SIDER
+SYM_941,supraventricular extrasystoles,Symptom (Side Effect) from SIDER
+SYM_942,rhinitis allergic,Symptom (Side Effect) from SIDER
+SYM_943,accident,Symptom (Side Effect) from SIDER
+SYM_944,benign neoplasm of skin,Symptom (Side Effect) from SIDER
+SYM_945,injection site haemorrhage,Symptom (Side Effect) from SIDER
+SYM_946,conjunctival disorder,Symptom (Side Effect) from SIDER
+SYM_947,angiopathy,Symptom (Side Effect) from SIDER
+SYM_948,anogenital warts,Symptom (Side Effect) from SIDER
+SYM_949,lymphopenia,Symptom (Side Effect) from SIDER
+SYM_950,aspartate aminotransferase increased,Symptom (Side Effect) from SIDER
+SYM_951,calciphylaxis,Symptom (Side Effect) from SIDER
+SYM_952,skin burning sensation,Symptom (Side Effect) from SIDER
+SYM_953,developmental glaucoma,Symptom (Side Effect) from SIDER
+SYM_954,blood potassium abnormal,Symptom (Side Effect) from SIDER
+SYM_955,blood sodium abnormal,Symptom (Side Effect) from SIDER
+SYM_956,scleroderma,Symptom (Side Effect) from SIDER
+SYM_957,metaplasia,Symptom (Side Effect) from SIDER
+SYM_958,congestive cardiomyopathy,Symptom (Side Effect) from SIDER
+SYM_959,hyperprolactinaemia,Symptom (Side Effect) from SIDER
+SYM_960,sepsis,Symptom (Side Effect) from SIDER
+SYM_961,hearing impaired,Symptom (Side Effect) from SIDER
+SYM_962,breast enlargement,Symptom (Side Effect) from SIDER
+SYM_963,venous occlusion,Symptom (Side Effect) from SIDER
+SYM_964,generalised erythema,Symptom (Side Effect) from SIDER
+SYM_965,formication,Symptom (Side Effect) from SIDER
+SYM_966,dystonia,Symptom (Side Effect) from SIDER
+SYM_967,chalazion,Symptom (Side Effect) from SIDER
+SYM_968,barrett's oesophagus,Symptom (Side Effect) from SIDER
+SYM_969,periventricular leukomalacia,Symptom (Side Effect) from SIDER
+SYM_970,embolism,Symptom (Side Effect) from SIDER
+SYM_971,breast pain,Symptom (Side Effect) from SIDER
+SYM_972,deep vein thrombosis,Symptom (Side Effect) from SIDER
+SYM_973,haemorrhagic stroke,Symptom (Side Effect) from SIDER
+SYM_974,cerebral haemorrhage,Symptom (Side Effect) from SIDER
+SYM_975,hot flush,Symptom (Side Effect) from SIDER
+SYM_976,menopausal symptoms,Symptom (Side Effect) from SIDER
+SYM_977,genital discharge,Symptom (Side Effect) from SIDER
+SYM_978,embolic stroke,Symptom (Side Effect) from SIDER
+SYM_979,cutis laxa,Symptom (Side Effect) from SIDER
+SYM_980,lacrimation decreased,Symptom (Side Effect) from SIDER
+SYM_981,abnormal labour,Symptom (Side Effect) from SIDER
+SYM_982,breast tenderness,Symptom (Side Effect) from SIDER
+SYM_983,oxygen saturation decreased,Symptom (Side Effect) from SIDER
+SYM_984,basal cell carcinoma,Symptom (Side Effect) from SIDER
+SYM_985,eye penetration,Symptom (Side Effect) from SIDER
+SYM_986,corneal perforation,Symptom (Side Effect) from SIDER
+SYM_987,pulmonary hypertension,Symptom (Side Effect) from SIDER
+SYM_988,oedema peripheral,Symptom (Side Effect) from SIDER
+SYM_989,fluid retention,Symptom (Side Effect) from SIDER
+SYM_990,myalgia,Symptom (Side Effect) from SIDER
+SYM_991,cervical polyp,Symptom (Side Effect) from SIDER
+SYM_992,cervicitis,Symptom (Side Effect) from SIDER
+SYM_993,tinea pedis,Symptom (Side Effect) from SIDER
+SYM_994,tinea cruris,Symptom (Side Effect) from SIDER
+SYM_995,animal bite,Symptom (Side Effect) from SIDER
+SYM_996,arthritis infective,Symptom (Side Effect) from SIDER
+SYM_997,burning mouth syndrome,Symptom (Side Effect) from SIDER
+SYM_998,aortic aneurysm,Symptom (Side Effect) from SIDER
+SYM_999,aphakia,Symptom (Side Effect) from SIDER
+SYM_1000,arterial occlusive disease,Symptom (Side Effect) from SIDER
+SYM_1001,atrioventricular block first degree,Symptom (Side Effect) from SIDER
+SYM_1002,chest discomfort,Symptom (Side Effect) from SIDER
+SYM_1003,myocardial rupture,Symptom (Side Effect) from SIDER
+SYM_1004,inflammatory bowel disease,Symptom (Side Effect) from SIDER
+SYM_1005,endometritis,Symptom (Side Effect) from SIDER
+SYM_1006,eye oedema,Symptom (Side Effect) from SIDER
+SYM_1007,bronchiectasis,Symptom (Side Effect) from SIDER
+SYM_1008,prothrombin level increased,Symptom (Side Effect) from SIDER
+SYM_1009,activated partial thromboplastin time prolonged,Symptom (Side Effect) from SIDER
+SYM_1010,serum ferritin increased,Symptom (Side Effect) from SIDER
+SYM_1011,iron overload,Symptom (Side Effect) from SIDER
+SYM_1012,application site vesicles,Symptom (Side Effect) from SIDER
+SYM_1013,hepatic cirrhosis,Symptom (Side Effect) from SIDER
+SYM_1014,glomerulonephritis,Symptom (Side Effect) from SIDER
+SYM_1015,hypoglycaemic coma,Symptom (Side Effect) from SIDER
+SYM_1016,varices oesophageal,Symptom (Side Effect) from SIDER
+SYM_1017,venoocclusive liver disease,Symptom (Side Effect) from SIDER
+SYM_1018,nodular regenerative hyperplasia,Symptom (Side Effect) from SIDER
+SYM_1019,portal hypertension,Symptom (Side Effect) from SIDER
+SYM_1020,bipolar disorder,Symptom (Side Effect) from SIDER
+SYM_1021,bipolar i disorder,Symptom (Side Effect) from SIDER
+SYM_1022,basedow's disease,Symptom (Side Effect) from SIDER
+SYM_1023,myositis,Symptom (Side Effect) from SIDER
+SYM_1024,oesophageal perforation,Symptom (Side Effect) from SIDER
+SYM_1025,mallory-weiss syndrome,Symptom (Side Effect) from SIDER
+SYM_1026,upper gastrointestinal haemorrhage,Symptom (Side Effect) from SIDER
+SYM_1027,muscle necrosis,Symptom (Side Effect) from SIDER
+SYM_1028,burkitt's lymphoma,Symptom (Side Effect) from SIDER
+SYM_1029,gastrointestinal perforation,Symptom (Side Effect) from SIDER
+SYM_1030,urethral disorder,Symptom (Side Effect) from SIDER
+SYM_1031,urinary tract disorder,Symptom (Side Effect) from SIDER
+SYM_1032,myelodysplastic syndrome,Symptom (Side Effect) from SIDER
+SYM_1033,osteosarcoma,Symptom (Side Effect) from SIDER
+SYM_1034,meningitis,Symptom (Side Effect) from SIDER
+SYM_1035,bladder spasm,Symptom (Side Effect) from SIDER
+SYM_1036,urine analysis abnormal,Symptom (Side Effect) from SIDER
+SYM_1037,chorioretinitis,Symptom (Side Effect) from SIDER
+SYM_1038,choroiditis,Symptom (Side Effect) from SIDER
+SYM_1039,application site irritation,Symptom (Side Effect) from SIDER
+SYM_1040,diverticulitis,Symptom (Side Effect) from SIDER
+SYM_1041,nightmare,Symptom (Side Effect) from SIDER
+SYM_1042,alanine aminotransferase increased,Symptom (Side Effect) from SIDER
+SYM_1043,abnormal dreams,Symptom (Side Effect) from SIDER
+SYM_1044,guillain-barre syndrome,Symptom (Side Effect) from SIDER
+SYM_1045,cervix disorder,Symptom (Side Effect) from SIDER
+SYM_1046,aerophagia,Symptom (Side Effect) from SIDER
+SYM_1047,haemorrhage intracranial,Symptom (Side Effect) from SIDER
+SYM_1048,iron deficiency,Symptom (Side Effect) from SIDER
+SYM_1049,restrictive cardiomyopathy,Symptom (Side Effect) from SIDER
+SYM_1050,infestation,Symptom (Side Effect) from SIDER
+SYM_1051,application site exfoliation,Symptom (Side Effect) from SIDER
+SYM_1052,injection site irritation,Symptom (Side Effect) from SIDER
+SYM_1053,application site dryness,Symptom (Side Effect) from SIDER
+SYM_1054,hypothyroidism,Symptom (Side Effect) from SIDER
+SYM_1055,intracranial pressure increased,Symptom (Side Effect) from SIDER
+SYM_1056,diabetic nephropathy,Symptom (Side Effect) from SIDER
+SYM_1057,hepatotoxicity,Symptom (Side Effect) from SIDER
+SYM_1058,right ventricular failure,Symptom (Side Effect) from SIDER
+SYM_1059,bone neoplasm,Symptom (Side Effect) from SIDER
+SYM_1060,pneumonia bacterial,Symptom (Side Effect) from SIDER
+SYM_1061,beckwith-wiedemann syndrome,Symptom (Side Effect) from SIDER
+SYM_1062,cryptorchism,Symptom (Side Effect) from SIDER
+SYM_1063,foetal death,Symptom (Side Effect) from SIDER
+SYM_1064,haemangioma,Symptom (Side Effect) from SIDER
+SYM_1065,drug interaction,Symptom (Side Effect) from SIDER
+SYM_1066,secondary adrenocortical insufficiency,Symptom (Side Effect) from SIDER
+SYM_1067,respiratory depth increased,Symptom (Side Effect) from SIDER
+SYM_1068,breech presentation,Symptom (Side Effect) from SIDER
+SYM_1069,faecal incontinence,Symptom (Side Effect) from SIDER
+SYM_1070,cold sweat,Symptom (Side Effect) from SIDER
+SYM_1071,wound haemorrhage,Symptom (Side Effect) from SIDER
+SYM_1072,amylase increased,Symptom (Side Effect) from SIDER
+SYM_1073,haematocrit decreased,Symptom (Side Effect) from SIDER
+SYM_1074,musculoskeletal disorder,Symptom (Side Effect) from SIDER
+SYM_1075,musculoskeletal pain,Symptom (Side Effect) from SIDER
+SYM_1076,cataplexy,Symptom (Side Effect) from SIDER
+SYM_1077,assisted fertilisation,Symptom (Side Effect) from SIDER
+SYM_1078,ventricular septal defect,Symptom (Side Effect) from SIDER
+SYM_1079,diaphragmatic hernia,Symptom (Side Effect) from SIDER
+SYM_1080,klinefelter's syndrome,Symptom (Side Effect) from SIDER
+SYM_1081,tooth hypoplasia,Symptom (Side Effect) from SIDER
+SYM_1082,haemobilia,Symptom (Side Effect) from SIDER
+SYM_1083,metrorrhagia,Symptom (Side Effect) from SIDER
+SYM_1084,bowen's disease,Symptom (Side Effect) from SIDER
+SYM_1085,type 2 diabetes mellitus,Symptom (Side Effect) from SIDER
+SYM_1086,crohn's disease,Symptom (Side Effect) from SIDER
+SYM_1087,psoriatic arthropathy,Symptom (Side Effect) from SIDER
+SYM_1088,pulmonary fibrosis,Symptom (Side Effect) from SIDER
+SYM_1089,splenic rupture,Symptom (Side Effect) from SIDER

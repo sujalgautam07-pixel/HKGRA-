@@ -1,0 +1,13 @@
+id,name,description
+TRT_1,Antifungals,Manually Curated Treatment
+TRT_2,Antihistamines,Manually Curated Treatment
+TRT_3,Antacids,Manually Curated Treatment
+TRT_4,Antiretroviral Therapy,Manually Curated Treatment
+TRT_5,Insulin,Manually Curated Treatment
+TRT_6,Metformin,Manually Curated Treatment
+TRT_7,ACE Inhibitors,Manually Curated Treatment
+TRT_8,Beta Blockers,Manually Curated Treatment
+TRT_9,Triptans,Manually Curated Treatment
+TRT_10,NSAIDs,Manually Curated Treatment
+TRT_11,Antimalarial drugs,Manually Curated Treatment
+TRT_12,Antibiotics,Manually Curated Treatment
